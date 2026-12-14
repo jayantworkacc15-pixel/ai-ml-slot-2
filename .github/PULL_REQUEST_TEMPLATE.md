@@ -2,6 +2,11 @@
 
 - [ ] `slot-allocation` — Claim this slot and become maintainer (change `[ ]` to `[x]` to mark this PR as a slot proposal)
 
+## Labels (Optional — for contributor PRs)
+
+<!-- List comma-separated labels created on this repo Labels tab, e.g. Labels: bug, challenge-1 -->
+Labels:
+
 ## Slot Allocation Proposal (Fill out when claiming a slot)
 
 Thumbnail: https://
