@@ -1,7 +1,8 @@
-## Slot Allocation Proposal
+## Pull Request Type
 
-Add your project proposal details below and apply the `slot-allocation` label.
-The first merged `slot-allocation` PR books this slot and grants you Maintainer access.
+- [ ] `slot-allocation` — Claim this slot and become maintainer (change `[ ]` to `[x]` to mark this PR as a slot proposal)
+
+## Slot Allocation Proposal (Fill out when claiming a slot)
 
 Thumbnail: https://
 Tech: TypeScript, React
